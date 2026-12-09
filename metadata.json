@@ -1,7 +1,7 @@
 {
   "name": "openmetrics_ui",
   "display_name": "Metrics",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "ui_qml",
   "interface": "universal",
   "category": "monitoring",
